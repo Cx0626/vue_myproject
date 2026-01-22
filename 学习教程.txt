@@ -1,0 +1,25 @@
+element-plus学习教程
+https://element-plus.org/zh-CN/component/overview
+
+
+【安装库说明】
+npm install vue@3.5.24Vue 3.5.24：
+Vue 是构建用户界面的渐进式 JS 框架，支持组件化和响应式开发。
+
+npm install axios@1.13.2
+Axios 1.13.2：基于 Promise 的 HTTP 客户端，用于前端发起接口请求。
+npm install echarts@6.0.0
+ECharts 6.0.0：开源可视化图表库，可快速实现各类数据图表展示。
+
+npm install element-plus@2.11.7
+Element Plus 2.11.7：Vue 3 桌面端 UI 组件库，提供丰富预设组件。
+
+
+npm install @element-plus/icons-vue@2.3.2
+@element-plus/icons-vue 2.3.2：Element Plus 配套图标库，适配组件库图标使用。
+
+npm install vue-router@4.6.3
+Vue Router 4.6.3：Vue 3 官方路由工具，实现单页面应用路由跳转。
+
+npm install marked
+marked用于实现AI聊天解析返回内容
